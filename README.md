@@ -40,7 +40,7 @@ It includes information related to:
 
 ## 📊 Dashboard Preview
 
-![IPL Dashboard](IPL_Dashboard_Preview.webp)
+![IPL Dashboard](IPL_Dashboard_Preview.png)
 
 ## 📈 Dashboard Features
 
@@ -66,7 +66,7 @@ It includes information related to:
 |------|-------------|
 | IPL_Analysis_Dashboard.xlsx | Interactive Excel dashboard |
 | IPL_Dataset.xlsx | IPL match dataset |
-| IPL_Dashboard_Preview.webp | Dashboard screenshot |
+| IPL_Dashboard_Preview.png | Dashboard screenshot |
 | README.md | Project documentation |
 
 ## 🚀 How to Use
